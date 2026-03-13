@@ -1,0 +1,46 @@
+.topnav {
+
+  
+  display: flex;
+  width: auto;
+  padding: auto;
+
+  
+  align-items: center;
+  padding: .1em;
+  margin:0;
+  color: #ede5e5;
+  border: solid;
+ 
+}
+#search1{
+    margin-right: auto;
+    
+}
+
+input[type="text"]{
+     width: 90%;
+    padding: 3px 10px;
+    border-radius: 5pxS;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    
+    font-size: 16px;
+    background-color: #f8f8f8;
+}
+body{
+    background-color: #eceff1;
+}
+main{
+    padding-left: 10px;
+}
+
+form{
+    padding-top: 4px;
+    background-color: rgb(251, 249, 247);
+    border-radius: 30px;
+    width: 800px;
+    padding-left: 50px;
+}

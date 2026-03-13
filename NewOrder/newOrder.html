@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="newOrder.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <nav class="topnav">
+        <div id="search1">
+            <input type="text" placeholder="Search Anything">
+            
+        </div>
+        
+        <button type="submit" style="background-color: rgb(49, 194, 92) ; color: aliceblue;border-radius: 5px;padding: 5px;" onclick="window.location.href='Orders/oders.html'">+ Order</button>
+        
+        <div id="profileImage">
+             <img src="profileImage.webp" alt="profileImage" height="40px"width='40px' >
+        </div>
+       
+    </nav>
+
+    <main>
+
+        <h2>New Order</h2>
+        <div>create a new customer order.</div>
+
+        <br>
+        <br>
+
+        <form action="">
+            <h4>Order Details</h4>
+            <p>fill in the information below to create a new order</p>
+
+            <h5>Customer Name</h5>
+            <input type="text" placeholder="e.g Emma Wilson">
+
+            <h5>Customer Email</h5>
+            <input type="text" placeholder="e.g Emma Wilson">
+
+            <h5>Product Name</h5>
+            <input type="text" placeholder="e.g Emma Wilson">
+
+            <h5>Amount</h5>
+            <input type="text" placeholder="e.g Emma Wilson">
+
+            <h5>Status</h5>
+           <select id="pending" name="pending">
+                <option value="pending">pending</option>
+                <option value="completed">completed</option>
+            </select>
+        </form>
+    </main>
+</body>
+</html>

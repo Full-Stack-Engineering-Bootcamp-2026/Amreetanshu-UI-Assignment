@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
 
 * {
     margin: 0;
@@ -17,14 +15,14 @@ body {
 
 .app {
     display: grid;
-    grid-template-columns: 220px 1fr;
+    grid-template-columns: 200px 1fr;
     height: 100vh;
 }
 
 
 
 .sidebar {
-    background-color: #0d1f17;
+    background-color: #1a1d1c;
     color: white;
     display: flex;
     flex-direction: column;
@@ -43,7 +41,7 @@ body {
 .logo-icon {
     width: 34px;
     height: 34px;
-    background-color: #2ecc71;
+    background-color: #308a56;
     border-radius: 8px;
     display: flex;
     align-items: center;
@@ -70,7 +68,7 @@ body {
     padding: 18px 16px 6px;
     font-size: 10px;
     text-transform: uppercase;
-    letter-spacing: 1.5px;
+    letter-spacing: 1.2px;
     color: rgba(255, 255, 255, 0.3);
 }
 .nav-item {
@@ -93,12 +91,12 @@ body {
 
 .nav-item.active {
     background-color: rgba(46, 204, 113, 0.15);
-    color: #2ecc71;
+    color: #5ccc8b;
 }
 
 .nav-badge {
     margin-left: auto;
-    background-color: #2ecc71;
+    background-color: #498663;
     color: white;
     font-size: 11px;
     font-weight: 700;
@@ -125,13 +123,13 @@ body {
     width: 32px;
     height: 32px;
     border-radius: 50%;
-    background-color: #1a4731;
+    background-color: #284b3a;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 12px;
     font-weight: 700;
-    color: #2ecc71;
+    color: #5fb985;
 }
 
 .profile-name {
@@ -233,7 +231,7 @@ body {
     height: 34px;
     border-radius: 50%;
     background-color: #dbeafe;
-    color: #1d4ed8;
+    color: #2d58cf;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -323,14 +321,14 @@ body {
 }
 
 .stat-change.up   { 
-    color: #16a34a; 
+    color: #75d397; 
 }
 .stat-change.down { 
-    color: #ef4444; 
+    color: #a64242; 
 }
 
 .stat-change .vs-text {
-    color: #6b7280;
+    color: #808ba1;
     font-weight: 400;
 }
 
@@ -369,13 +367,13 @@ body {
 
 .view-all-link {
     font-size: 13px;
-    color: #2ecc71;
+    color: #4a8c66;
     text-decoration: none;
     font-weight: 500;
 }
 
 .view-all-link:hover {
-    color: #27ae60;
+    color: #3d8a5d;
 }
 
 
@@ -609,24 +607,24 @@ input[type="checkbox"] {
 }
 
 .page-btn.active {
-    background-color: #2ecc71;
+    background-color: #538267;
     color: white;
-    border-color: #2ecc71;
+    border-color: #3b7252;
 }
 
-/* NEW ORDER FORM*/
+
 
 .form-card {
     background-color: white;
     border-radius: 10px;
-    padding: 28px;
+    padding: 20px;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
-    max-width: 560px;
+    max-width: 400px;
 }
 
 .form-card h3 {
     font-size: 16px;
-    font-weight: 700;
+    font-weight: 500;
     margin-bottom: 4px;
 }
 
@@ -662,7 +660,7 @@ input[type="checkbox"] {
 
 .form-group input:focus,
 .form-group select:focus {
-    border-color: #2ecc71;
+    border-color: #55906d;
     box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.12);
 }
 
@@ -691,5 +689,5 @@ input[type="checkbox"] {
 
 .btn-cancel:hover {
     border-color: #9ca3af;
-    color: #111827;
+    color: #232f49;
 }

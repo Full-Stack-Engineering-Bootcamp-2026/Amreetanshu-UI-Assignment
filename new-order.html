@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex - New Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <div class="logo-icon">$</div>
+                <div>
+                    <div class="logo-text">Apex</div>
+                    <div class="logo-sub">Dashboard</div>
+                </div>
+            </div>
+
+            <div class="sidebar-label">Overview</div>
+
+            <a href="dashboard.html" class="nav-item">
+                Dashboard
+            </a>
+        
+            <a href="orders.html" class="nav-item active">
+                Orders
+                <span class="nav-badge">12</span>
+            </a>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">AS</div>
+                <div>
+                    <div class="profile-name">Aigars S.</div>
+                    <div class="profile-role">Admin</div>
+                </div>
+            </div>
+
+        </aside>
+
+        
+        <div class="main">
+
+            <nav class="navbar">
+                <div class="search-box">
+                    <input type="text" placeholder="Search anything...">
+                </div>
+                <div class="nav-right">
+                    <a href="new-order.html" class="btn-primary">+ New Order</a>
+                    <div class="user-avatar">AS</div>
+                </div>
+            </nav>
+
+            <div class="content">
+
+                <h1 class="page-title">New Order</h1>
+                <p class="page-subtitle">Create a new customer order.</p>
+
+                <div class="form-card">
+                    <h3>Order Details</h3>
+                    <p class="form-desc">Fill in the information below to create a new order.</p>
+
+                    <div class="form-group">
+                        <label for="customer-name">Customer Name</label>
+                        <input type="text" id="customer-name" placeholder="e.g. Emma Wilson">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-email">Customer Email</label>
+                        <input type="email" id="customer-email" placeholder="e.g. emma@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-name">Product Name</label>
+                        <input type="text" id="product-name" placeholder="e.g. Pro Dashboard License">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amount">Amount</label>
+                        <input type="number" id="amount" placeholder="0.00" step="0.01" min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="status">Status</label>
+                        <select id="status">
+                            <option>Pending</option>
+                            <option>Processing</option>
+                            <option>Completed</option>
+                            <option>Cancelled</option>
+                        </select>
+                    </div>
+
+                    <div class="btn-group">
+
+                        <button class="btn-primary" onclick="submitOrder()">Create Order</button>
+                        
+                        <a href="orders.html" class="btn-cancel">Cancel</a>
+                    </div>
+
+                </div>
+                
+
+            </div>
+        
+
+        </div>
+        
+
+    </div>
+
+
+
+
+
+
+
+</body>
+
+</html>

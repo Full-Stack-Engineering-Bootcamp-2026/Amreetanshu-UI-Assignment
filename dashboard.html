@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        
+        <aside class="sidebar">
+
+            
+            <div class="sidebar-logo">
+                <div class="logo-icon">$</div>
+                <div>
+                    <div class="logo-text">Apex</div>
+                    <div class="logo-sub">Dashboard</div>
+                </div>
+            </div>
+
+            <div class="sidebar-label">Overview</div>
+
+            
+            <a href="dashboard.html" class="nav-item active">
+                Dashboard
+            </a>
+            <a href="orders.html" class="nav-item">
+                Orders
+                
+            </a>
+
+            
+            <div class="sidebar-profile">
+                <div class="profile-avatar">AS</div>
+                <div>
+                    <div class="profile-name">Aigars S.</div>
+                    <div class="profile-role">Admin</div>
+                </div>
+            </div>
+
+        </aside>
+
+    
+        <div class="main">
+
+            
+            <nav class="navbar">
+                <div class="search-box">
+                    <input type="text" placeholder="Search anything...">
+                </div>
+                <div class="nav-right">
+                    <a href="new-order.html" class="btn-primary">+ New Order</a>
+                    <div class="user-avatar">AS</div>
+                </div>
+            </nav>
+
+            
+            <div class="content">
+
+                <h1 class="page-title">Dashboard</h1>
+                <p class="page-subtitle">Welcome back, Aigars. Here's what's happening with your business today.</p>
+
+                
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <div>
+                                <p class="stat-label">Total Revenue</p>
+                                <h2 class="stat-value">$48,295</h2>
+                            </div>
+                        </div>
+                        <p class="stat-change up"> +12.5% <span class="vs-text">vs last month</span></p>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <div>
+                                <p class="stat-label">Active Users</p>
+                                <h2 class="stat-value">2,847</h2>
+                            </div>
+                        </div>
+                        <p class="stat-change up"> +8.2% <span class="vs-text">vs last month</span></p>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <div>
+                                <p class="stat-label">Total Orders</p>
+                                <h2 class="stat-value">1,432</h2>
+                            </div>
+                        </div>
+                        <p class="stat-change down"> -3.1% <span class="vs-text">vs last month</span></p>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <div>
+                                <p class="stat-label">Page Views</p>
+                                <h2 class="stat-value">284K</h2>
+                            </div>
+                        </div>
+                        <p class="stat-change up"> +24.7% <span class="vs-text">vs last month</span></p>
+                    </div>
+
+                </div>
+                
+
+                
+                <div class="dashboard-panels">
+
+                    
+                    <div class="panel">
+                        <div class="panel-header">
+                            <div>
+                                <p class="panel-title">Recent Orders</p>
+                                <p class="panel-subtitle">Latest transactions from your store</p>
+                            </div>
+                            <a href="orders.html" class="view-all-link">View all </a>
+                        </div>
+
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Customer</th>
+                                    <th>Order ID</th>
+                                    <th>Product</th>
+                                    <th>Status</th>
+                                    <th>Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="avatar" style="background-color: #dcfce7; color: #15803d;">EW</div>
+                                            <div class="customer-info">
+                                                <div class="name">Emma Wilson</div>
+                                                <div class="email">emma@example.com</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="order-id">ORD-7891</span></td>
+                                    <td>Pro Dashboard License</td>
+                                    <td><span class="badge completed">Completed</span></td>
+                                    <td class="amount">$299.00</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="avatar" style="background-color: #dbeafe; color: #1d4ed8;">JC</div>
+                                            <div class="customer-info">
+                                                <div class="name">James Chen</div>
+                                                <div class="email">james@company.io</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="order-id">ORD-7890</span></td>
+                                    <td>Team Plan Upgrade</td>
+                                    <td><span class="badge processing">Processing</span></td>
+                                    <td class="amount">$599.00</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="avatar" style="background-color: #fce7f3; color: #be185d;">SG</div>
+                                            <div class="customer-info">
+                                                <div class="name">Sofia Garcia</div>
+                                                <div class="email">sofia@startup.co</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="order-id">ORD-7889</span></td>
+                                    <td>Enterprise License</td>
+                                    <td><span class="badge completed">Completed</span></td>
+                                    <td class="amount">$1,499.00</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="avatar" style="background-color: #fef3c7; color: #b45309;">AT</div>
+                                            <div class="customer-info">
+                                                <div class="name">Alex Thompson</div>
+                                                <div class="email">alex@dev.com</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="order-id">ORD-7888</span></td>
+                                    <td>Single License</td>
+                                    <td><span class="badge pending">Pending</span></td>
+                                    <td class="amount">$79.00</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="avatar" style="background-color: #ede9fe; color: #7c3aed;">MS</div>
+                                            <div class="customer-info">
+                                                <div class="name">Maria Santos</div>
+                                                <div class="email">maria@agency.co</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="order-id">ORD-7887</span></td>
+                                    <td>Pro Dashboard License</td>
+                                    <td><span class="badge completed">Completed</span></td>
+                                    <td class="amount">$299.00</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="customer-cell">
+                                            <div class="avatar" style="background-color: #fee2e2; color: #b91c1c;">DK</div>
+                                            <div class="customer-info">
+                                                <div class="name">David Kim</div>
+                                                <div class="email">david@tech.io</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="order-id">ORD-7886</span></td>
+                                    <td>Team Plan Upgrade</td>
+                                    <td><span class="badge cancelled">Cancelled</span></td>
+                                    <td class="amount">$599.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+
+                    
+                    <div class="panel">
+                        <div class="panel-header">
+                            <div>
+                                <p class="panel-title">Recent Activity</p>
+                                <p class="panel-subtitle">Latest events from your store</p>
+                            </div>
+                            <a href="#" class="view-all-link">View all </a>
+                        </div>
+
+                        <div class="activity-list">
+
+                            <div class="activity-item">
+                                <div>
+                                    <p class="activity-title">New order placed</p>
+                                    <p class="activity-desc">Emma Wilson purchased Pro Dashboard License</p>
+                                    <p class="activity-time">2 min ago</p>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div>
+                                    <p class="activity-title">New customer registered</p>
+                                    <p class="activity-desc">James Chen created an account</p>
+                                    <p class="activity-time">15 min ago</p>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div>
+                                    <p class="activity-title">5-star review received</p>
+                                    <p class="activity-desc">"Amazing template, exactly what I needed!"</p>
+                                    <p class="activity-time">1 hour ago</p>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div>
+                                    <p class="activity-title">Payment received</p>
+                                    <p class="activity-desc">$1,499 from Sofia Garcia</p>
+                                    <p class="activity-time">2 hours ago</p>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div>
+                                    <p class="activity-title">Support ticket resolved</p>
+                                    <p class="activity-desc">Ticket #4521 marked as resolved</p>
+                                    <p class="activity-time">3 hours ago</p>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div>
+                                    <p class="activity-title">New order placed</p>
+                                    <p class="activity-desc">Alex Thompson purchased Single License</p>
+                                    <p class="activity-time">5 hours ago</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    
+
+                    </div>
+
+
+                </div>
+    
+
+            </div>
+    
+
+        </div>
+        
+
+    </div>
+    
+
+</body>
+
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex - Orders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <div class="logo-icon">$</div>
+                <div>
+                    <div class="logo-text">Apex</div>
+                    <div class="logo-sub">Dashboard</div>
+                </div>
+            </div>
+
+            <div class="sidebar-label">Overview</div>
+
+            <a href="dashboard.html" class="nav-item">
+                Dashboard
+            </a>
+            <a href="orders.html" class="nav-item active">
+                Orders
+                <span class="nav-badge">12</span>
+            </a>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">AS</div>
+                <div>
+                    <div class="profile-name">Aigars S.</div>
+                    <div class="profile-role">Admin</div>
+                </div>
+            </div>
+
+        </aside>
+
+        
+        <div class="main">
+
+            <nav class="navbar">
+                <div class="search-box">
+                    <input type="text" placeholder="Search anything...">
+                </div>
+                <div class="nav-right">
+                    <a href="new-order.html" class="btn-primary">+ New Order</a>
+                    <div class="user-avatar">AS</div>
+                </div>
+            </nav>
+
+            <div class="content">
+
+                <h1 class="page-title">Orders</h1>
+                <p class="page-subtitle">Manage and track all customer orders.</p>
+
+                <div class="orders-card">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th class="check-col">
+                                    <input type="checkbox" id="select-all">
+                                </th>
+                                <th>Order</th>
+                                <th>Customer</th>
+                                <th>Product</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7891</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #dcfce7; color: #15803d;">EW</div>
+                                        <div class="customer-info">
+                                            <div class="name">Emma Wilson</div>
+                                            <div class="email">emma@example.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Pro Dashboard License</td>
+                                <td><span class="badge completed">Completed</span></td>
+                                <td>Feb 14, 2026</td>
+                                <td class="amount">$299.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7890</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #dbeafe; color: #1d4ed8;">JC</div>
+                                        <div class="customer-info">
+                                            <div class="name">James Chen</div>
+                                            <div class="email">james@company.io</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Team Plan Upgrade</td>
+                                <td><span class="badge processing">Processing</span></td>
+                                <td>Feb 14, 2026</td>
+                                <td class="amount">$599.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7889</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #fce7f3; color: #be185d;">SG</div>
+                                        <div class="customer-info">
+                                            <div class="name">Sofia Garcia</div>
+                                            <div class="email">sofia@startup.co</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Enterprise License</td>
+                                <td><span class="badge completed">Completed</span></td>
+                                <td>Feb 13, 2026</td>
+                                <td class="amount">$1,499.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7888</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #fef3c7; color: #b45309;">AT</div>
+                                        <div class="customer-info">
+                                            <div class="name">Alex Thompson</div>
+                                            <div class="email">alex@dev.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Single License</td>
+                                <td><span class="badge pending">Pending</span></td>
+                                <td>Feb 13, 2026</td>
+                                <td class="amount">$79.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7887</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #ede9fe; color: #7c3aed;">MS</div>
+                                        <div class="customer-info">
+                                            <div class="name">Maria Santos</div>
+                                            <div class="email">maria@agency.co</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Pro Dashboard License</td>
+                                <td><span class="badge completed">Completed</span></td>
+                                <td>Feb 12, 2026</td>
+                                <td class="amount">$299.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7886</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #fee2e2; color: #b91c1c;">DK</div>
+                                        <div class="customer-info">
+                                            <div class="name">David Kim</div>
+                                            <div class="email">david@tech.io</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Team Plan Upgrade</td>
+                                <td><span class="badge cancelled">Cancelled</span></td>
+                                <td>Feb 12, 2026</td>
+                                <td class="amount">$599.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7885</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #d1fae5; color: #065f46;">LP</div>
+                                        <div class="customer-info">
+                                            <div class="name">Lisa Park</div>
+                                            <div class="email">lisa@design.co</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Pro Dashboard License</td>
+                                <td><span class="badge completed">Completed</span></td>
+                                <td>Feb 11, 2026</td>
+                                <td class="amount">$299.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7884</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #ffedd5; color: #9a3412;">RM</div>
+                                        <div class="customer-info">
+                                            <div class="name">Ryan Mitchell</div>
+                                            <div class="email">ryan@startup.co</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Enterprise License</td>
+                                <td><span class="badge completed">Completed</span></td>
+                                <td>Feb 11, 2026</td>
+                                <td class="amount">$1,499.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7883</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #e0f2fe; color: #0369a1;">NP</div>
+                                        <div class="customer-info">
+                                            <div class="name">Nina Patel</div>
+                                            <div class="email">nina@corp.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Single License</td>
+                                <td><span class="badge processing">Processing</span></td>
+                                <td>Feb 10, 2026</td>
+                                <td class="amount">$79.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="check-col"><input type="checkbox"></td>
+                                <td><span class="order-id">ORD-7882</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar" style="background-color: #f0fdf4; color: #166534;">TB</div>
+                                        <div class="customer-info">
+                                            <div class="name">Tom Bradley</div>
+                                            <div class="email">tom@agency.io</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Team Plan Upgrade</td>
+                                <td><span class="badge pending">Pending</span></td>
+                                <td>Feb 10, 2026</td>
+                                <td class="amount">$599.00</td>
+                                <td><button class="more-btn">···</button></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                
+                    <div class="table-footer">
+                        <span class="showing-text">Showing 1-10 of 20 results</span>
+                        <div class="footer-right">
+                            <div class="rows-label">
+                                Rows
+                                <select>
+                                    <option>10</option>
+                                    <option>25</option>
+                                    <option>50</option>
+                                </select>
+                            </div>
+                            <div class="pagination">
+                                <button class="page-btn">Previous</button>
+                                <button class="page-btn active">1</button>
+                                <button class="page-btn">2</button>
+                                <button class="page-btn">Next</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+
+            </div>
+            
+
+        </div>
+        
+
+    </div>
+
+
+</body>
+
+</html>
